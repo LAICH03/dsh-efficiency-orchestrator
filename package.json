@@ -1,6 +1,6 @@
 {
   "name": "dsh-efficiency-orchestrator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One plugin that replaces DSH's read/glob/grep with ops_* aliases and orchestrates batching, loop-breaking, and budget guards to save tokens and steps.",
   "license": "MIT",
   "repository": {
@@ -48,7 +48,7 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": "^0.2.2-rc.2"
+    "dsh": ">=0.1.7-rc.1 <0.2.2-0 || >=0.2.2-alpha.3 <0.2.3-0"
   },
   "dsh": {
     "bundle": {
